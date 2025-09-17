@@ -1,0 +1,13 @@
+{
+  "name": "grocery-functions",
+  "description": "Firebase Functions for Grocery Inventory App",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.10.0",
+    "firebase-functions": "^4.2.1",
+    "@sendgrid/mail": "^8.0.0"
+  }
+}
